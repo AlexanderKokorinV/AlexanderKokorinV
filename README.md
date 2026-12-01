@@ -87,4 +87,4 @@
 
 * 📱 **Telegram:** [@alexancore](https://t.me)
 * 📧 **Email:** [kokoralexander@yandex.ru](mailto:kokoralexander@yandex.ru)
-* 🌐 **Сайт-визитка:** [alexander-python-backend-fastapi.ru](https://alexander-python-backend-fastapi.ru)
+* 🌐 **Сайт-визитка:** https://sandercore.pythonanywhere.com/ 
