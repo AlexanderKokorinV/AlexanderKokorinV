@@ -21,6 +21,7 @@
 ## 🛠️ Tech Stack
 
 ### Backend & API
+![FastAPI](https://img.shields.io/badge/FastAPI-%23009688?style=for-the-badge&logo=fastapi&logoColor=%23FFFFFF)
 ![Static Badge](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=%23FFC61C)
 ![Static Badge](https://img.shields.io/badge/Django-%23092E20?style=for-the-badge&logo=django&logoColor=%23FFFFFF)
 ![Static Badge](https://img.shields.io/badge/Django%20REST%20Framework%20(DRF)-%23A33035?style=for-the-badge)
