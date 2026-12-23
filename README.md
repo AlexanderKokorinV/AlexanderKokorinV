@@ -22,6 +22,8 @@
 
 ### Backend & API
 ![FastAPI](https://img.shields.io/badge/FastAPI-%23009688?style=for-the-badge&logo=fastapi&logoColor=%23FFFFFF)
+![Pydantic](https://img.shields.io/badge/Pydantic-%23E92063?style=for-the-badge&logo=pydantic&logoColor=%23FFFFFF)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-%23D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=%23FFFFFF)
 ![Static Badge](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=%23FFC61C)
 ![Static Badge](https://img.shields.io/badge/Django-%23092E20?style=for-the-badge&logo=django&logoColor=%23FFFFFF)
 ![Static Badge](https://img.shields.io/badge/Django%20REST%20Framework%20(DRF)-%23A33035?style=for-the-badge)
@@ -43,6 +45,7 @@
 ![Static Badge](https://img.shields.io/badge/Nginx-%23009639?style=for-the-badge&logo=nginx&logoColor=%23FFFFFF)
 ![Static Badge](https://img.shields.io/badge/GitHub%20Actions-%232088FF?style=for-the-badge&logo=GitHub%20Actions&logoColor=%23FFFFFF)
 ![Static Badge](https://img.shields.io/badge/React-%2361DAFB?style=for-the-badge&logo=react&logoColor=%23000000)
+![TypeScript](https://img.shields.io/badge/TypeScript-%233178C6?style=for-the-badge&logo=typescript&logoColor=%23FFFFFF)
 ![Static Badge](https://img.shields.io/badge/Pytest-%230A9EDC?style=for-the-badge&logo=Pytest&logoColor=%23FCFBFA)
 ![Static Badge](https://img.shields.io/badge/Yandex%20Cloud-%235282FF?style=for-the-badge&logo=yandexcloud&logoColor=%23FCFBFA)
 
